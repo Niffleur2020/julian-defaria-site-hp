@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="Un petit site de fan pour explorer le monde de Harry Potter.">
+  <title>Le Petit Sorcier — Harry Potter</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#accueil" aria-label="Le Petit Sorcier, accueil">✦ Le Petit Sorcier</a>
+    <nav aria-label="Navigation principale">
+      <a href="#personnages">Personnages</a>
+      <a href="#maisons">Maisons</a>
+      <a href="#livres">Livres</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <p class="eyebrow">Une petite porte vers un grand monde</p>
+      <h1>La magie commence<br>avec <span>une histoire.</span></h1>
+      <p class="intro">Pousse la porte de Poudlard, retrouve tes personnages préférés et découvre ta maison.</p>
+      <a class="button" href="#maisons">Trouver ma maison <span aria-hidden="true">↗</span></a>
+      <span class="hero-mark" aria-hidden="true">✦</span>
+    </section>
+
+    <section class="section" id="personnages">
+      <div class="section-title"><p class="eyebrow">Le trio et ses proches</p><h2>Des visages familiers</h2></div>
+      <div class="cards characters">
+        <article class="card"><span class="card-icon">⚡</span><h3>Harry Potter</h3><p>Le garçon qui a survécu, courageux même quand il doute.</p></article>
+        <article class="card"><span class="card-icon">✧</span><h3>Hermione Granger</h3><p>Curieuse et brillante, elle a toujours un livre à portée de main.</p></article>
+        <article class="card"><span class="card-icon">♟</span><h3>Ron Weasley</h3><p>Un ami fidèle qui sait garder son humour dans les moments difficiles.</p></article>
+      </div>
+    </section>
+
+    <section class="section houses-section" id="maisons">
+      <div class="section-title"><p class="eyebrow">Le choixpeau t’attend</p><h2>Quelle sera ta maison ?</h2></div>
+      <div class="cards houses">
+        <article class="house gryffondor"><span>01</span><h3>Gryffondor</h3><p>Le courage et la bravoure.</p></article>
+        <article class="house serpentard"><span>02</span><h3>Serpentard</h3><p>L’ambition et la détermination.</p></article>
+        <article class="house poufsouffle"><span>03</span><h3>Poufsouffle</h3><p>La loyauté et la patience.</p></article>
+        <article class="house serdaigle"><span>04</span><h3>Serdaigle</h3><p>La curiosité et la sagesse.</p></article>
+      </div>
+    </section>
+
+    <section class="section books-section" id="livres">
+      <div class="section-title"><p class="eyebrow">Du premier au dernier tome</p><h2>Sept livres, une aventure</h2></div>
+      <ol class="books">
+        <li><span>01</span> L’École des sorciers</li><li><span>02</span> La Chambre des secrets</li>
+        <li><span>03</span> Le Prisonnier d’Azkaban</li><li><span>04</span> La Coupe de feu</li>
+        <li><span>05</span> L’Ordre du Phénix</li><li><span>06</span> Le Prince de sang-mêlé</li>
+        <li><span>07</span> Les Reliques de la Mort</li>
+      </ol>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="quiz-card">
+        <p class="eyebrow">Un petit défi magique</p><h2>As-tu bien suivi l’histoire ?</h2>
+        <form id="quiz-form">
+          <fieldset><legend>1. Quelle matière enseigne Rogue ?</legend>
+            <label><input type="radio" name="q1" value="0" required> La métamorphose</label>
+            <label><input type="radio" name="q1" value="1"> Les potions</label>
+            <label><input type="radio" name="q1" value="0"> La botanique</label>
+          </fieldset>
+          <fieldset><legend>2. Quel est le prénom de Dumbledore ?</legend>
+            <label><input type="radio" name="q2" value="1" required> Albus</label>
+            <label><input type="radio" name="q2" value="0"> Arthur</label>
+            <label><input type="radio" name="q2" value="0"> Aberforth</label>
+          </fieldset>
+          <fieldset><legend>3. Quel animal représente Serdaigle ?</legend>
+            <label><input type="radio" name="q3" value="1" required> L’aigle</label>
+            <label><input type="radio" name="q3" value="0"> Le blaireau</label>
+            <label><input type="radio" name="q3" value="0"> Le serpent</label>
+          </fieldset>
+          <button class="button" type="submit">Voir mon résultat <span aria-hidden="true">↗</span></button>
+          <p class="result" id="result" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#accueil">✦ Le Petit Sorcier</a><p>Un site de fan, fait avec un peu de magie.</p></footer>
+</body>
+</html>
