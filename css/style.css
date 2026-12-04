@@ -22,6 +22,7 @@ h1 span{color:var(--gold);font-style:italic}
 .section-title h2,.quiz-card h2{margin-bottom:0;font-size:clamp(29px,4vw,42px);font-weight:400;letter-spacing:-.025em}
 .cards{display:grid;gap:14px}
 .characters{grid-template-columns:repeat(3,1fr)}
+.news{grid-template-columns:repeat(2,1fr)}
 .card,.house{padding:25px;background:var(--panel);border:1px solid var(--line)}
 .card-icon{color:var(--gold);font-size:22px}
 .card h3,.house h3{margin:20px 0 6px;font-size:20px;font-weight:400}
@@ -44,5 +45,5 @@ input{accent-color:var(--gold)}
 footer{display:flex;align-items:center;justify-content:space-between;padding:25px max(6vw,24px);border-top:1px solid var(--line)}
 footer p{margin:0;color:var(--muted);font-size:13px}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-@media(max-width:700px){.topbar{align-items:flex-start;gap:14px;flex-direction:column}nav{width:100%;gap:0;justify-content:space-between}nav a{font-size:12px}.hero{padding-top:100px}.hero:after{right:-130px;top:10%}.hero-mark{right:12%;font-size:52px}.characters{grid-template-columns:1fr}.houses{grid-template-columns:1fr 1fr}.section{padding-top:65px;padding-bottom:65px}.books{grid-template-columns:1fr}footer{align-items:flex-start;gap:10px;flex-direction:column}}
+@media(max-width:700px){.topbar{align-items:flex-start;gap:14px;flex-direction:column}nav{width:100%;gap:0;justify-content:space-between}nav a{font-size:12px}.hero{padding-top:100px}.hero:after{right:-130px;top:10%}.hero-mark{right:12%;font-size:52px}.characters,.news{grid-template-columns:1fr}.houses{grid-template-columns:1fr 1fr}.section{padding-top:65px;padding-bottom:65px}.books{grid-template-columns:1fr}footer{align-items:flex-start;gap:10px;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
